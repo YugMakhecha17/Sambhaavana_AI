@@ -1,0 +1,5 @@
+{
+  "name": "Sambhaavana AI",
+  "description": "An AI-powered recruitment agent that finds and analyzes candidates based on a job brief and location, providing a scored list for easy evaluation.",
+  "requestFramePermissions": []
+}

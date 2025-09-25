@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="https://storage.googleapis.com/aistudio-project-marketplace-app-prod/459048386189/edO12k3u0G29/icon_1720547161869_0.jpeg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sambhaavana AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@700&display=swap');
+      
+      :root {
+        /* New Professional & Minimal Palette */
+        --primary-indigo: #1A3C8C;
+        --primary-indigo-hover: #0D2A66;
+        --secondary-gray: #6C757D;
+        --bg-soft-gray: #F5F7FA;
+        --text-charcoal: #212529;
+        --neutral-border: #E5E7EB;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--bg-soft-gray);
+        background-image: linear-gradient(to bottom right, #FFFFFF, var(--bg-soft-gray));
+        color: var(--text-charcoal);
+        min-height: 100vh;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      body::before,
+      body::after {
+        content: '';
+        position: absolute;
+        width: 300px;
+        height: 300px;
+        background-image: radial-gradient(circle, rgba(26, 60, 140, 0.03) 1px, transparent 1px);
+        background-size: 15px 15px;
+        z-index: 0;
+      }
+
+      body::before {
+        top: -50px;
+        left: -50px;
+      }
+
+      body::after {
+        bottom: -50px;
+        right: -50px;
+      }
+      
+      #root {
+        position: relative;
+        z-index: 1;
+      }
+
+      .font-devanagari {
+        font-family: 'Noto Sans Devanagari', sans-serif;
+      }
+
+      /* Page transitions */
+      .page-fade-enter { opacity: 0; }
+      .page-fade-enter-active { opacity: 1; transition: opacity 300ms; }
+      .page-fade-exit { opacity: 1; }
+      .page-fade-exit-active { opacity: 0; transition: opacity 300ms; }
+
+      /* NavLink underline animation */
+      .nav-link-underline::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background-color: var(--primary-indigo);
+        transform: scaleX(0);
+        transform-origin: bottom right;
+        transition: transform 0.25s ease-out;
+      }
+      .nav-link-underline:hover::after,
+      .nav-link-underline.active::after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.20.0",
+    "react-transition-group": "https://aistudiocdn.com/react-transition-group@^4.4.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
